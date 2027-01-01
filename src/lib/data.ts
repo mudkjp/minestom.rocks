@@ -208,7 +208,7 @@ export const data: Category[] = [
                 name: "Terra",
                 description: "A popular world generation plugin which supports Minestom.",
                 link: "https://github.com/PolyhedralDev/Terra",
-                version: "26.3"
+                version: "26.4"
             },
             {
                 name: "NBStom",
@@ -220,13 +220,13 @@ export const data: Category[] = [
                 name: "Tools and Twaddle",
                 description: "Pluggable server-side modding framework for Minestom.",
                 link: "https://github.com/everbuild-org/tools-and-twaddle",
-                version: "26.2"
+                version: "26.4.1"
             },
             {
                 name: "Blocks and Stuff",
                 description: "Common block and fluid implementations for Minestom built on Tools and Twaddle.",
                 link: "https://github.com/everbuild-org/blocks-and-stuff",
-                version: "26.3"
+                version: "26.4.1"
             },
             {
                 name: "minecraft-heads-minestom",
